@@ -36,7 +36,7 @@ Draco and Naos are named after stars. What I train in, how far it's gone, and wh
 - **Status:** active, new
 - **Weight:** 12 kg in Strava, which includes about 1 kg of added gear (so roughly 11 kg for the bike itself)
 - **Use:** longer road rides and Zone 2 base
-- **Fit:** first long ride 11-29 (~50 km). Left shoulder blade, outer arm and outer palms sore; the hoods feel set too high on the bars. To do: level the hoods with the bar tops, check the saddle is level, recheck after the next ride.
+- **Fit:** first long ride 11-29 (~50 km). Left shoulder blade, outer arm and outer palms sore, plus lower left back on the hard last leg; the hoods feel set too high on the bars. To do: level the hoods with the bar tops, check the saddle is level and the height is right (no hip rocking), recheck after the next ride.
 
 ### Draco · Cosmic Eldorado 1.0L · `draco` {#draco}
 - **Bike:** Cosmic Eldorado 1.0L, green, 26" MTB
