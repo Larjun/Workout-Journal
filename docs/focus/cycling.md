@@ -6,11 +6,11 @@ tags:
 
 # Cycling focus
 
-*Living document: update goals, mistakes and progress as they change. Last updated 2026-11-19.*
+*Living document: update goals, mistakes and progress as they change. Last updated 2026-11-29.*
 
 ## Context
 - Lifelong cyclist. Rode a road bike in the US (Oct 2025 – Sep 2026, 38 rides, ~900 km).
-- Now riding a restored 26" mountain bike in Chennai (abandoned for 7 years). No plans for a road or hybrid bike for now.
+- Riding in Chennai on Naos (Triban RC520 road bike, from 11-29) and Draco (restored 26" MTB). See [Gear](../gear/index.md).
 - Routes are limited by Chennai traffic and road options. Judge rides on effort and duration, not speed or distance.
 - HR zones (Strava): Z1 0–124 · Z2 125–154 · Z3 155–169 · Z4 170–184 · Z5 185+
 
@@ -31,18 +31,20 @@ tags:
 - Rest days are rest days: at most 30 min at HR under 130.
 - Front and rear lights plus something reflective for early rides.
 
-## Recurring mistakes (from US riding history)
+## Recurring mistakes
 1. **Every ride at the same moderately hard effort.** Average HR 158–165 for hours (45 km at 158, 61 km at 162 for 3+ hours). Too hard to build base, too easy to count as real intensity.
 2. **Speed plateaued for a year.** ~19–21 km/h in Oct 2025 and still ~19–20 in Sep 2026.
 3. **Long gaps:** one ride in Feb, nothing mid-May to Aug, then only 3 rides before moving.
 4. **Rode while sick** (St. Patrick's Day). Don't.
-5. **Bike fit:** back hurt on the new road bike. Check fit and saddle height on the MTB.
+5. **Bike fit:** back hurt on the old road bike (Arrow). On Naos (11-29): left shoulder blade, outer arm and outer palms sore; the hoods feel too high. Fix the hoods and saddle tilt before the next long ride.
+6. **Hammering the last leg home.** 11-29: 6.6 km at HR 162, max 177, after 2 hours of easy group riding. Same habit as the runs home. Ride home at group pace.
 
 ## What's improving
 - **First truly easy rides in my history:** 11-07 (HR 131), 11-12 (HR 137, entirely Zone 2).
 - **11-14:** 72 min at HR 140 with no decoupling (first half ~16.5 km/h at 142, second half ~15.7 at 138). First evidence of aerobic durability.
 - **11-15 event:** 27 km at 19.8 km/h on the MTB at HR 162, matching old road-bike speeds at a similar HR (drafting likely helped).
 - **11-19:** 25 km at 19.7 km/h at HR 137 (~98% Zone 2). Event speed at 25 bpm lower HR; partly a stop-free route, but a big aerobic signal.
+- **11-29:** ~50 km with the group at HR 120–132 on the group legs. Twice my longest Chennai ride, comfortably aerobic.
 
 ## Chennai ride log
 | Date | Ride | Distance | Moving time | Avg speed | Avg HR | Max HR |
@@ -52,6 +54,7 @@ tags:
 | 11-14 | First medium-distance ride | 20.3 km | 72 min | 17.0 km/h | 140 | 169 |
 | 11-15 | Thooral 25 (event) | 27.1 km | 82 min | 19.8 km/h | 162 | 182 |
 | 11-19 | 25 km Zone 2 | 24.9 km | 76 min | 19.7 km/h | 137 | 163 |
+| 11-29 | Group birthday ride (Naos) | 47.5 km (~50) | 160 min | 17.8 km/h | 132 | 177 |
 
 ## Historical distance distribution (US, 38 rides)
 | Distance | Rides |
