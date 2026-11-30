@@ -2,13 +2,27 @@
 
 Draco and Naos are named after stars. What I train in, how far it's gone, and when to replace it. Each session's front matter has a `gear:` field with one of the IDs below, and the totals table is rebuilt from those fields every time the site builds.
 
-*Last updated 2026-11-28.*
+*Last updated 2026-11-30.*
+
+## Strava mileage
+Updated from Strava's gear totals after every activity. Strava totals include everything logged to that gear, including sessions from before this journal.
+
+*As of 2026-11-30 (after the 3.5 km run).*
+
+| Gear | Type | Strava name | Brand / model | Strava distance | Status | Replace / service at |
+|---|---|---|---|---|---|---|
+| [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 4.2 km | Active | 600–800 km (0.6% used) |
+| [Moab](#moab) | Shoe | — | Merrell Moab | 6.4 km | Active (walking/hiking) | — |
+| [FuzionFit+](#fuzionfit-plus) | Shoe | not in Strava | Puma FuzionFit+ | — (45.4 km in this journal) | Retired from running | — |
+| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 47.5 km | Active | First check + fit at ~100 km |
+| [Draco](#draco) | Bike | Draco | Cosmic Eldorado 1.0L (MTB) | 92.2 km | Active | — |
+| [Arrow](#arrow) | Bike | Arrow | Road bike | 828.8 km | Retired (sold) | — |
 
 ## Distance logged in this journal
 
 <!-- gear-totals -->
 
-*Run distances include warm-up and cool-down walking. Strava distances below are what Strava reports for that gear, which can include sessions from before this journal.*
+*Built from each session's `gear:` field. Run distances include warm-up and cool-down walking.*
 
 ## Shoes
 
@@ -26,7 +40,6 @@ Draco and Naos are named after stars. What I train in, how far it's gone, and wh
 
 ### Merrell Moab · `moab` {#moab}
 - **Status:** active, walking and hiking (not for running)
-- **Strava distance:** 6.4 km
 
 ## Bikes
 
@@ -42,17 +55,18 @@ Draco and Naos are named after stars. What I train in, how far it's gone, and wh
 - **Bike:** Cosmic Eldorado 1.0L, green, 26" MTB
 - **Name:** after WD J1330+6435, a greenish white dwarf in the constellation Draco
 - **Status:** active
-- **Strava distance:** 92.2 km · **weight:** 15 kg
+- **Weight:** 15 kg (Strava)
 - **History:** restored after sitting abandoned for 7 years. Every ride from 2026-11-07 to 2026-11-19.
 - **Maintenance:** bolts back out (lost the bottle cage on 11-12). Check stem, seatpost, saddle clamp, brakes and cage mounts, and use threadlocker.
 - **Calories:** Strava undercounts this bike. Estimate from power (kJ ≈ kcal) plus ~0–20%.
 
 ### Arrow · road bike · `arrow` {#arrow}
 - **Status:** retired (sold)
-- **Strava distance:** 828.8 km
+- **Weight:** 9.5 kg (Strava)
 - **Notes:** frame was too big and the bars too wide; fixed partly with a shorter, lower stem.
 
 ## Rules
+- After every activity: refresh the Strava mileage table from Strava's gear totals and update the "As of" date.
 - Tag every session with `gear:`. Use a list if a session used more than one item, e.g. `gear: [winflo-12, moab]`.
 - Shoes: note the date when they start to feel flat, as well as the distance.
 - Bikes: log maintenance here (date + what was done), not in session entries.
