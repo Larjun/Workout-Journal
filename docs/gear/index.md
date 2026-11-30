@@ -17,7 +17,7 @@ Draco and Naos are named after stars. What I train in, how far it's gone, and wh
 - **Bought:** 2026-11-28
 - **Why:** the most cushioned of the shoes I tried (Puma Darter Pro, adidas Adizero and Questar, Nike Pegasus 42, ASICS Gel Pulse 17). At my easy pace, protection matters more than weight or a responsive feel.
 - **Replace at:** ~600–800 km, or earlier if the midsole feels flat or the outsole wears through
-- **Notes:** first run in them is the next session. Add it to Strava as gear so distance tracks there too.
+- **Notes:** first run 11-30: felt much better and faster than the FuzionFit+. Both calves ached, so ease in. Added to Strava as gear.
 
 ### Puma FuzionFit+ · `fuzionfit-plus` {#fuzionfit-plus}
 - **Status:** retired from running 2026-11-28; walking only

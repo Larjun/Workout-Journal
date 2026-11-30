@@ -6,7 +6,7 @@ tags:
 
 # Running focus
 
-*Living document: update goals, mistakes and progress as they change. Last updated 2026-11-28.*
+*Living document: update goals, mistakes and progress as they change. Last updated 2026-11-30.*
 
 ## Context
 - Back to running after 3+ years off. Following the Runna "New To Running" plan (week 7 of 8 as of 2026-11-17).
@@ -38,7 +38,7 @@ tags:
 
 ## Current limiter
 - **Legs, not heart.** On 11-26 HR stayed flat (~155–161) while pace and legs faded in rep 2. Muscular endurance and impact tolerance lag the aerobic engine. Add leg strength twice a week and progress volume only when legs recover between runs.
-- **Shoes:** the Puma FuzionFit+ were worn out (compressed midsole, worn outsole, soft heel counter), and feet struggled on 11-28. **Replaced 11-28 with the Nike Winflo 12** (see [Gear](../gear/index.md)). Watch whether feet hold up better in week 9.
+- **Shoes:** the Puma FuzionFit+ were worn out (compressed midsole, worn outsole, soft heel counter), and feet struggled on 11-28. **Replaced 11-28 with the Nike Winflo 12** (see [Gear](../gear/index.md)). Feet felt much better on 11-30, but the shoes made the pace creep up (10:50 at HR 155) and both calves ached. Run by HR, not by feel.
 
 ## What's improving
 - **Average HR on easy sessions:** 164 (11-06) → 145 (11-11) → 142 (11-13) → 152 over a longer continuous 3 km (11-17).
@@ -60,6 +60,7 @@ tags:
 | 11-24 | Continuous 3.25 km (rain) | 12:45 | 151 | 186 (206 sprint home) | ~146 |
 | 11-26 | 2 × 2.5 km (humid) | 12:32 → 13:37 | 155 / 158 | 167 | ~146 |
 | 11-28 | Continuous 4.25 km (humid) | 11:48 | 150 | 172 | ~146 |
+| 11-30 | Continuous 3.5 km (Winflo 12, day after 50 km ride) | 10:50 | 155 | 170 | ~144 |
 
 ## Notes
 - Calves got sore on 11-06. Doing calf raises (3 × 15, three times a week). Stop running for sharp or localized pain.
