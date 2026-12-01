@@ -2,19 +2,19 @@
 
 Draco and Naos are named after stars. What I train in, how far it's gone, and when to replace it. Each session's front matter has a `gear:` field with one of the IDs below, and the totals table is rebuilt from those fields every time the site builds.
 
-*Last updated 2026-11-30.*
+*Last updated 2026-12-01.*
 
 ## Strava mileage
 Updated from Strava's gear totals after every activity. Strava totals include everything logged to that gear, including sessions from before this journal.
 
-*As of 2026-11-30 (after the 3.5 km run).*
+*As of 2026-12-01 (after the 32 km ride).*
 
 | Gear | Type | Strava name | Brand / model | Strava distance | Status | Replace / service at |
 |---|---|---|---|---|---|---|
 | [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 4.2 km | Active | 600–800 km (0.6% used) |
 | [Moab](#moab) | Shoe | — | Merrell Moab | 6.4 km | Active (walking/hiking) | — |
 | [FuzionFit+](#fuzionfit-plus) | Shoe | not in Strava | Puma FuzionFit+ | — (45.4 km in this journal) | Retired from running | — |
-| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 47.5 km | Active | First check + fit at ~100 km |
+| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 79.3 km | Active | First check + fit at ~100 km |
 | [Draco](#draco) | Bike | Draco | Cosmic Eldorado 1.0L (MTB) | 92.2 km | Active | — |
 | [Arrow](#arrow) | Bike | Arrow | Road bike | 828.8 km | Retired (sold) | — |
 

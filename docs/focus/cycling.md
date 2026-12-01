@@ -6,7 +6,7 @@ tags:
 
 # Cycling focus
 
-*Living document: update goals, mistakes and progress as they change. Last updated 2026-11-29.*
+*Living document: update goals, mistakes and progress as they change. Last updated 2026-12-01.*
 
 ## Context
 - Lifelong cyclist. Rode a road bike in the US (Oct 2025 – Sep 2026, 38 rides, ~900 km).
@@ -44,6 +44,7 @@ tags:
 - **11-14:** 72 min at HR 140 with no decoupling (first half ~16.5 km/h at 142, second half ~15.7 at 138). First evidence of aerobic durability.
 - **11-15 event:** 27 km at 19.8 km/h on the MTB at HR 162, matching old road-bike speeds at a similar HR (drafting likely helped).
 - **11-19:** 25 km at 19.7 km/h at HR 137 (~98% Zone 2). Event speed at 25 bpm lower HR; partly a stop-free route, but a big aerobic signal.
+- **12-01:** 21.4 km/h at HR 139 over 32 km with no fade (split 2 within 1 km/h at lower HR). Fastest aerobic ride in Chennai, on the road bike.
 - **11-29:** ~50 km with the group at HR 120–132 on the group legs. Twice my longest Chennai ride, comfortably aerobic.
 
 ## Chennai ride log
@@ -55,6 +56,7 @@ tags:
 | 11-15 | Thooral 25 (event) | 27.1 km | 82 min | 19.8 km/h | 162 | 182 |
 | 11-19 | 25 km Zone 2 | 24.9 km | 76 min | 19.7 km/h | 137 | 163 |
 | 11-29 | Group birthday ride (Naos) | 47.5 km (~50) | 160 min | 17.8 km/h | 132 | 177 |
+| 12-01 | Solo ride, fasted (Naos) | 31.8 km | 89 min | 21.4 km/h | 139 | 169 |
 
 ## Historical distance distribution (US, 38 rides)
 | Distance | Rides |

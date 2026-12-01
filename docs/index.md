@@ -22,6 +22,7 @@ Details: [Running focus](focus/running.md) · [Cycling focus](focus/cycling.md) 
 
 | Date | Type | Session | Verdict |
 |---|---|---|---|
+| 2026-12-01 | Ride | [32 km solo on Naos](sessions/2026/2026-12-01-ride.md) | Best Chennai ride: 21.4 km/h at HR 139, no fade; one sprint to HR 169 |
 | 2026-11-30 | Run | [Continuous 3.5 km (new shoes)](sessions/2026/2026-11-30-run.md) | Fastest continuous run (10:50) but HR 155, cap broken in 2nd half; both calves ached |
 | 2026-11-29 | Ride | [Group birthday ride (~50 km)](sessions/2026/2026-11-29-ride.md) | Longest Chennai ride; group legs easy (HR 120–132), solo leg home at HR 162; bike fit to fix |
 | 2026-11-28 | Run | [Continuous 4.25 km](sessions/2026/2026-11-28-run.md) | Longest continuous run: faster and lower HR than 3.75 km on 11-18; feet were the limiter |
