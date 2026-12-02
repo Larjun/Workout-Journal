@@ -17,9 +17,9 @@ tags:
 ## Active goals
 | Goal | Target | Status |
 |---|---|---|
-| Cadence | 148 spm for the whole run | Stuck at ~146 (11-17, 11-18); only ~29% of 11-18 at 148+. Metronome now at 152 |
-| Easy-run HR | Under 160; under 165 late in the run | ✅ 11-18: 92% under 160, peak 166, drift only +12 bpm |
-| Pacing | Steady effort, no surges | 11-18: yo-yo between ~10:00 and ~14:00/km every 0.5–0.8 km |
+| Cadence | 148 spm for the whole run | Stuck at ~146 (11-17 → 11-28), ~144 on 11-30. Metronome 148 → 150, smaller steps |
+| Easy-run HR | Under 160; under 165 late in the run | ✅ 11-26, 11-28 · ❌ 11-30 in new shoes (avg 155, second half 160–170) |
+| Pacing | Steady effort, no surges | Sprint finish 11-24; km-2 surge 11-28; start surge 11-30 |
 
 ## Rules for easy runs
 - Conversational pace means HR, not pace. Slow down or walk to stay under the cap.

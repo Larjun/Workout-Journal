@@ -19,7 +19,7 @@ tags:
 |---|---|---|
 | Weekly long ride | Zone 2, +~10 min/week toward 90–120 min | 72 min @140 (11-14) → 76 min @137, 98% Z2 (11-19) ✅ |
 | Climb control | Flyover and bridge peaks under ~155 | Anna University flyover 157 → 145 avg (11-19); one spike to 163 on Moopanar Bridge |
-| Easy by default | ~80% of rides easy (HR 125–150), ~20% hard | Back on track since 11-07; 11-15 was a deliberate event |
+| Easy by default | ~80% of rides easy (HR 125–150), ~20% hard | Group sections easy; solo legs too hard (11-29 home 162; 12-02 149 / 145, partly traffic) |
 
 ## Rules
 - Easy rides: HR 125–150, and you can talk the whole time.

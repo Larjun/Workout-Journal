@@ -6,15 +6,19 @@ Sessions are analysed with Claude (using my Strava data) and written up here as 
 
 ## Current focus
 
-### Running: Runna "New To Running" plan, week 7 of 8
-1. **Cadence:** hold 148 spm for the whole run (stuck at ~146 on 11-17 and 11-18). Set the metronome to 152 to land at 148–150.
-2. **Effort cap:** keep easy-run HR under 160, and under 165 late in the run. Walk 20–30 s if over 165.
-3. **Pacing:** never start faster than I finish. My default "own pace" is still too hard.
+### Running: Runna "New To Running" plan, week 9 of 9, first 5K on Sun 12-06
+1. **Effort cap:** easy-run HR under 160. The new shoes feel fast; run by HR, not by feel.
+2. **Cadence:** metronome at 148, then 150. Smaller steps landing under the hips, rhythm from the arms.
+3. **Pacing:** no start surges and no sprint finishes.
 
-### Cycling: Zone 2 base on a restored 26" MTB
-1. **Weekly long ride:** ~76 min in Zone 2 (125–154 bpm) and growing ~10 min/week, toward 90–120 min. Eat at 45–60 min on rides over ~75 min.
-2. **Climb control:** keep flyover and bridge peaks under ~155 by shifting down early and spinning.
-3. **Keep hard rides rare:** events are fine; don't let event effort (HR ~160+) become normal riding.
+### Cycling: Zone 2 base on Naos (Triban RC520)
+1. **Long ride:** one 90 min+ Zone 2 ride a week (done: 2 h 40 min on 11-29).
+2. **Solo legs easy:** HR under ~145 to and from group rides, where traffic allows.
+3. **Bike fit:** shop fit and first service now that Naos is past 100 km.
+
+### Triathlon: sprint, Sun 12-20 (300 m swim / 20 km bike / 3 km run)
+1. **Swim is the limiter:** 3 swims a week; 300 m with at most 2 short wall rests by 12-13.
+2. **Brick:** one ride-then-run session before race week.
 
 Details: [Running focus](focus/running.md) · [Cycling focus](focus/cycling.md) · [Gear](gear/index.md) · [Browse by tag](tags.md)
 
@@ -43,7 +47,7 @@ Details: [Running focus](focus/running.md) · [Cycling focus](focus/cycling.md) 
 | 2026-11-04 | Run | [2 × 1.5 km](sessions/2026/2026-11-04-run.md) | Rep 1 too fast, rep 2 at HR 176 |
 | 2026-11-03 | Run | [Continuous 2 km](sessions/2026/2026-11-03-run.md) | 9:03/km at HR 162, too fast for conversational |
 
-Weekly reviews: [2026-W46](weekly/2026-W46.md) · [2026-W45](weekly/2026-W45.md)
+Weekly reviews: [2026-W48](weekly/2026-W48.md) · [2026-W47](weekly/2026-W47.md) · [2026-W46](weekly/2026-W46.md) · [2026-W45](weekly/2026-W45.md)
 
 ## Session entry template
 
