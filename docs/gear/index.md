@@ -2,19 +2,19 @@
 
 Draco and Naos are named after stars. What I train in, how far it's gone, and when to replace it. Each session's front matter has a `gear:` field with one of the IDs below, and the totals table is rebuilt from those fields every time the site builds.
 
-*Last updated 2026-12-01.*
+*Last updated 2026-12-02.*
 
 ## Strava mileage
 Updated from Strava's gear totals after every activity. Strava totals include everything logged to that gear, including sessions from before this journal.
 
-*As of 2026-12-01 (after the 32 km ride).*
+*As of 2026-12-02 (after the 37 km group ride).*
 
 | Gear | Type | Strava name | Brand / model | Strava distance | Status | Replace / service at |
 |---|---|---|---|---|---|---|
 | [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 4.2 km | Active | 600–800 km (0.6% used) |
 | [Moab](#moab) | Shoe | — | Merrell Moab | 6.4 km | Active (walking/hiking) | — |
 | [FuzionFit+](#fuzionfit-plus) | Shoe | not in Strava | Puma FuzionFit+ | — (45.4 km in this journal) | Retired from running | — |
-| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 79.3 km | Active | First check + fit at ~100 km |
+| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 116.6 km | Active | First check + fit due now (past 100 km) |
 | [Draco](#draco) | Bike | Draco | Cosmic Eldorado 1.0L (MTB) | 92.2 km | Active | — |
 | [Arrow](#arrow) | Bike | Arrow | Road bike | 828.8 km | Retired (sold) | — |
 
@@ -49,7 +49,7 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
 - **Status:** active, new
 - **Weight:** 12 kg in Strava, which includes about 1 kg of added gear (so roughly 11 kg for the bike itself)
 - **Use:** longer road rides and Zone 2 base
-- **Fit:** first long ride 11-29 (~50 km). Left shoulder blade, outer arm and outer palms sore, plus lower left back on the hard last leg; the hoods feel set too high on the bars. To do: level the hoods with the bar tops, check the saddle is level and the height is right (no hip rocking), recheck after the next ride. 12-01: wrist fine, left arm sore again, brief knee pain eased by pointing the toes slightly outward.
+- **Fit:** first long ride 11-29 (~50 km). Left shoulder blade, outer arm and outer palms sore, plus lower left back on the hard last leg; the hoods feel set too high on the bars. To do: level the hoods with the bar tops, check the saddle is level and the height is right (no hip rocking), recheck after the next ride. 12-01: wrist fine, left arm sore again, brief knee pain eased by pointing the toes slightly outward. 12-02: the saddle had twisted; realigning it fixed the left-arm pain.
 
 ### Draco · Cosmic Eldorado 1.0L · `draco` {#draco}
 - **Bike:** Cosmic Eldorado 1.0L, green, 26" MTB

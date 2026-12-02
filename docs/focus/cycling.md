@@ -6,7 +6,7 @@ tags:
 
 # Cycling focus
 
-*Living document: update goals, mistakes and progress as they change. Last updated 2026-12-01.*
+*Living document: update goals, mistakes and progress as they change. Last updated 2026-12-02.*
 
 ## Context
 - Lifelong cyclist. Rode a road bike in the US (Oct 2025 – Sep 2026, 38 rides, ~900 km).
@@ -36,8 +36,8 @@ tags:
 2. **Speed plateaued for a year.** ~19–21 km/h in Oct 2025 and still ~19–20 in Sep 2026.
 3. **Long gaps:** one ride in Feb, nothing mid-May to Aug, then only 3 rides before moving.
 4. **Rode while sick** (St. Patrick's Day). Don't.
-5. **Bike fit:** back hurt on the old road bike (Arrow). On Naos (11-29): left shoulder blade, outer arm and outer palms sore, lower left back on the hard last leg; the hoods feel too high. Fix the hoods and saddle tilt before the next long ride.
-6. **Hammering the last leg home.** 11-29: 6.6 km at HR 162, max 177, after 2 hours of easy group riding. Same habit as the runs home. Ride home at group pace.
+5. **Bike fit:** back hurt on the old road bike (Arrow). On Naos (11-29): left shoulder blade, outer arm and outer palms sore, lower left back on the hard last leg; the hoods feel too high. Fix the hoods and saddle tilt before the next long ride. 12-02: realigning a twisted saddle fixed the left-arm pain.
+6. **Hammering the last leg home.** 11-29: 6.6 km at HR 162, max 177, after 2 hours of easy group riding. Same habit as the runs home. Ride home at group pace. 12-02: better (home leg HR 145), but the leg to the meeting point was rushed (HR 149, max 172). Solo legs = warm-up and cool-down, HR under ~145.
 
 ## What's improving
 - **First truly easy rides in my history:** 11-07 (HR 131), 11-12 (HR 137, entirely Zone 2).
@@ -57,6 +57,7 @@ tags:
 | 11-19 | 25 km Zone 2 | 24.9 km | 76 min | 19.7 km/h | 137 | 163 |
 | 11-29 | Group birthday ride (Naos) | 47.5 km (~50) | 160 min | 17.8 km/h | 132 | 177 |
 | 12-01 | Solo ride, fasted (Naos) | 31.8 km | 89 min | 21.4 km/h | 139 | 169 |
+| 12-02 | Group ride, rain (Naos) | 37.3 km | 101 min | 22.1 km/h | 141 | 172 |
 
 ## Historical distance distribution (US, 38 rides)
 | Distance | Rides |
