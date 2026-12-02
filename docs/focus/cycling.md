@@ -37,7 +37,7 @@ tags:
 3. **Long gaps:** one ride in Feb, nothing mid-May to Aug, then only 3 rides before moving.
 4. **Rode while sick** (St. Patrick's Day). Don't.
 5. **Bike fit:** back hurt on the old road bike (Arrow). On Naos (11-29): left shoulder blade, outer arm and outer palms sore, lower left back on the hard last leg; the hoods feel too high. Fix the hoods and saddle tilt before the next long ride. 12-02: realigning a twisted saddle fixed the left-arm pain.
-6. **Hammering the last leg home.** 11-29: 6.6 km at HR 162, max 177, after 2 hours of easy group riding. Same habit as the runs home. Ride home at group pace. 12-02: better (home leg HR 145), but the leg to the meeting point was rushed (HR 149, max 172). Solo legs = warm-up and cool-down, HR under ~145.
+6. **Hammering the last leg home.** 11-29: 6.6 km at HR 162, max 177, after 2 hours of easy group riding. Same habit as the runs home. Ride home at group pace. 12-02: better (home leg HR 145), but the leg to the meeting point was rushed (HR 149, max 172). Solo legs = warm-up and cool-down, HR under ~145 where traffic allows. HR spikes from fighting Chennai traffic are context, not a training mistake: judge effort on open-road and group sections.
 
 ## What's improving
 - **First truly easy rides in my history:** 11-07 (HR 131), 11-12 (HR 137, entirely Zone 2).
