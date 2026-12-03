@@ -6,7 +6,7 @@ tags:
 
 # Running focus
 
-*Living document: update goals, mistakes and progress as they change. Last updated 2026-11-30.*
+*Living document: update goals, mistakes and progress as they change. Last updated 2026-12-03.*
 
 ## Context
 - Back to running after 3+ years off. Following the Runna "New To Running" plan (week 7 of 8 as of 2026-11-17).
@@ -61,6 +61,7 @@ tags:
 | 11-26 | 2 × 2.5 km (humid) | 12:32 → 13:37 | 155 / 158 | 167 | ~146 |
 | 11-28 | Continuous 4.25 km (humid) | 11:48 | 150 | 172 | ~146 |
 | 11-30 | Continuous 3.5 km (Winflo 12, day after 50 km ride) | 10:50 | 155 | 170 | ~144 |
+| 12-03 | 2 × 2.5 km walk-run (27 °C, day after 37 km ride) | 11:34 → 12:36 | 147 | 169 | ~143 |
 
 ## Notes
 - Calves got sore on 11-06. Doing calf raises (3 × 15, three times a week). Stop running for sharp or localized pain.
