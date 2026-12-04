@@ -6,7 +6,7 @@ tags:
 
 # Running focus
 
-*Living document: update goals, mistakes and progress as they change. Last updated 2026-12-03.*
+*Living document: update goals, mistakes and progress as they change. Last updated 2026-12-04.*
 
 ## Context
 - Back to running after 3+ years off. Following the Runna "New To Running" plan (week 7 of 8 as of 2026-11-17).
@@ -18,7 +18,7 @@ tags:
 | Goal | Target | Status |
 |---|---|---|
 | Cadence | 148 spm for the whole run | Stuck at ~146 (11-17 → 11-28), ~144 on 11-30. Metronome 148 → 150, smaller steps |
-| Easy-run HR | Under 160; under 165 late in the run | ✅ 11-26, 11-28 · ❌ 11-30 in new shoes (avg 155, second half 160–170) |
+| Easy-run HR | Under 160; under 165 late in the run | ✅ 11-26, 11-28 · ❌ 11-30 (avg 155) · ⚠️ 12-03 heat drift to 169 · ✅ 12-04: 92% under 160, max 165 |
 | Pacing | Steady effort, no surges | Sprint finish 11-24; km-2 surge 11-28; start surge 11-30 |
 
 ## Rules for easy runs
@@ -62,6 +62,7 @@ tags:
 | 11-28 | Continuous 4.25 km (humid) | 11:48 | 150 | 172 | ~146 |
 | 11-30 | Continuous 3.5 km (Winflo 12, day after 50 km ride) | 10:50 | 155 | 170 | ~144 |
 | 12-03 | 2 × 2.5 km walk-run (27 °C, day after 37 km ride) | 11:34 → 12:36 | 147 | 169 | ~143 |
+| 12-04 | Continuous 4.5 km (26 °C, 89%) | 11:35 | 149 | 165 | ~144 |
 
 ## Notes
 - Calves got sore on 11-06. Doing calf raises (3 × 15, three times a week). Stop running for sharp or localized pain.
