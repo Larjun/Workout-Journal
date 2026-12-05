@@ -25,7 +25,7 @@ tags:
 - Easy rides: HR 125–150, and you can talk the whole time.
 - Shift down early on flyovers; spin, don't stand and push.
 - Pulling away from signals: spin up in an easy gear.
-- The day before a run: keep it 30–40 min and very easy. (Broken 12-05: 2 h at HR 145 before the first 5K.)
+- The day before a run: keep it 30–40 min and very easy.
 - Ride-then-run back to back ("brick" workouts) not yet. Runs need fresh legs.
 - Rides over ~75 min: eat at 45–60 min (banana or dates). Red Bull isn't hydration; carry water.
 - Rest days are rest days: at most 30 min at HR under 130.
@@ -58,7 +58,7 @@ tags:
 | 11-29 | Group birthday ride (Naos) | 47.5 km (~50) | 160 min | 17.8 km/h | 132 | 177 |
 | 12-01 | Solo ride, fasted (Naos) | 31.8 km | 89 min | 21.4 km/h | 139 | 169 |
 | 12-02 | Group ride, rain (Naos) | 37.3 km | 101 min | 22.1 km/h | 141 | 172 |
-| 12-05 | Long ride, day before 5K (Naos) | 43.4 km | 121 min | 21.5 km/h | 145 | 175 |
+| 12-05 | Long ride (Naos) | 43.4 km | 121 min | 21.5 km/h | 145 | 175 |
 
 ## Historical distance distribution (US, 38 rides)
 | Distance | Rides |
