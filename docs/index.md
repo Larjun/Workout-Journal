@@ -26,6 +26,7 @@ Details: [Running focus](focus/running.md) · [Cycling focus](focus/cycling.md) 
 
 | Date | Type | Session | Verdict |
 |---|---|---|---|
+| 2026-12-05 | Ride | [43 km (day before 5K)](sessions/2026/2026-12-05-ride.md) | Strong ride (21.5 km/h) but the wrong one: 2 h, HR 145, RE 87 the day before the first 5K |
 | 2026-12-04 | Run | [Continuous 4.5 km](sessions/2026/2026-12-04-run.md) | Longest continuous run: 11:35/km at HR 149, 92% under 160; ready for Sunday |
 | 2026-12-03 | Run | [2 × 2.5 km walk-run (heat)](sessions/2026/2026-12-03-run.md) | ~1 min/km faster than the same session on 11-26; heat drift in rep 2 (HR 144 → 158) |
 | 2026-12-02 | Ride | [Group ride (37 km)](sessions/2026/2026-12-02-ride.md) | Fastest ride (22.1 km/h); group HR 136 but solo legs harder (149 / 145); saddle fix cured left arm |
