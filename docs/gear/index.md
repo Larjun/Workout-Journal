@@ -14,7 +14,7 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
 | [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 15.7 km | Active | 600–800 km (~2% used) |
 | [Moab](#moab) | Shoe | — | Merrell Moab | 6.4 km | Active (walking/hiking) | — |
 | [FuzionFit+](#fuzionfit-plus) | Shoe | not in Strava | Puma FuzionFit+ | — (45.4 km in this journal) | Retired from running | — |
-| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 160.0 km | Active | First check + fit due now (past 100 km) |
+| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 160.0 km | Active | Fitted 12-05 (70 mm stem); first service if not done with the fit |
 | [Draco](#draco) | Bike | Draco | Cosmic Eldorado 1.0L (MTB) | 92.2 km | Active | — |
 | [Arrow](#arrow) | Bike | Arrow | Road bike | 828.8 km | Retired (sold) | — |
 
@@ -50,6 +50,13 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
 - **Weight:** 12 kg in Strava, which includes about 1 kg of added gear (so roughly 11 kg for the bike itself)
 - **Use:** longer road rides and Zone 2 base
 - **Fit:** first long ride 11-29 (~50 km). Left shoulder blade, outer arm and outer palms sore, plus lower left back on the hard last leg; the hoods feel set too high on the bars. To do: level the hoods with the bar tops, check the saddle is level and the height is right (no hip rocking), recheck after the next ride. 12-01: wrist fine, left arm sore again, brief knee pain eased by pointing the toes slightly outward. 12-02: the saddle had twisted; realigning it fixed the left-arm pain.
+- **Professional fit (2026-12-05, at ~160 km):**
+    - Saddle height raised a lot
+    - Saddle moved slightly forward
+    - Hoods angled inward
+    - Stem swapped from the stock 80 mm to 70 mm (shorter reach)
+    - To check over the next rides: knee pain gone? palms, shoulder and lower back? any new back-of-knee or hamstring soreness from the higher saddle?
+    - Record the saddle height (centre of the crank axle to the top of the saddle) and setback, so the position can be restored if the seatpost slips.
 
 ### Draco · Cosmic Eldorado 1.0L · `draco` {#draco}
 - **Bike:** Cosmic Eldorado 1.0L, green, 26" MTB
