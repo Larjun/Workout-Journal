@@ -6,7 +6,7 @@ Sessions are analysed with Claude (using my Strava data) and written up here as 
 
 ## Current focus
 
-### Running: Runna "New To Running" plan, week 9 of 9, first 5K on Mon 12-07
+### Running: New To Running complete (first 5 km on 12-06). Next: Runna "Run Faster", 10 weeks, 3 runs a week
 1. **Effort cap:** easy-run HR under 160. The new shoes feel fast; run by HR, not by feel.
 2. **Cadence:** metronome at 148, then 150. Smaller steps landing under the hips, rhythm from the arms.
 3. **Pacing:** no start surges and no sprint finishes.
@@ -26,6 +26,7 @@ Details: [Running focus](focus/running.md) · [Cycling focus](focus/cycling.md) 
 
 | Date | Type | Session | Verdict |
 |---|---|---|---|
+| 2026-12-06 | Run | [First 5 km](sessions/2026/2026-12-06-run.md) | Plan complete: 57:42, negative split (12:09 → 10:34), avg HR 143 |
 | 2026-12-05 | Ride | [43 km](sessions/2026/2026-12-05-ride.md) | Strong ride (21.5 km/h, HR 145); under-drank and under-fuelled; 5K moved to Mon 12-07 |
 | 2026-12-04 | Run | [Continuous 4.5 km](sessions/2026/2026-12-04-run.md) | Longest continuous run: 11:35/km at HR 149, 92% under 160; ready for Sunday |
 | 2026-12-03 | Run | [2 × 2.5 km walk-run (heat)](sessions/2026/2026-12-03-run.md) | ~1 min/km faster than the same session on 11-26; heat drift in rep 2 (HR 144 → 158) |

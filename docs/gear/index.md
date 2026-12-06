@@ -2,16 +2,16 @@
 
 Draco and Naos are named after stars. What I train in, how far it's gone, and when to replace it. Each session's front matter has a `gear:` field with one of the IDs below, and the totals table is rebuilt from those fields every time the site builds.
 
-*Last updated 2026-12-05.*
+*Last updated 2026-12-06.*
 
 ## Strava mileage
 Updated from Strava's gear totals after every activity. Strava totals include everything logged to that gear, including sessions from before this journal.
 
-*As of 2026-12-05 (after the 43 km ride).*
+*As of 2026-12-06 (after the first 5 km).*
 
 | Gear | Type | Strava name | Brand / model | Strava distance | Status | Replace / service at |
 |---|---|---|---|---|---|---|
-| [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 15.7 km | Active | 600–800 km (~2% used) |
+| [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 21.3 km | Active | 600–800 km (~3% used) |
 | [Moab](#moab) | Shoe | — | Merrell Moab | 6.4 km | Active (walking/hiking) | — |
 | [FuzionFit+](#fuzionfit-plus) | Shoe | not in Strava | Puma FuzionFit+ | — (45.4 km in this journal) | Retired from running | — |
 | [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 160.0 km | Active | Fitted 12-05 (70 mm stem); first service if not done with the fit |
