@@ -1,6 +1,7 @@
 site_name: Workout Journal
 site_description: Running and cycling journal with honest session critiques
 site_url: https://workout.larjun.me/
+copyright: 'Kept with the <a href="https://github.com/Larjun/claude-workout-journal-skill">Claude Workout Journal skill</a>'
 repo_url: https://github.com/Larjun/Workout-Journal
 repo_name: Larjun/Workout-Journal
 edit_uri: edit/main/docs/
