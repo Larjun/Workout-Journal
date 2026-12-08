@@ -2,7 +2,7 @@
 
 Draco and Naos are named after stars. What I train in, how far it's gone, and when to replace it. Each session's front matter has a `gear:` field with one of the IDs below, and the totals table is rebuilt from those fields every time the site builds.
 
-*Last updated 2026-12-06.*
+*Last updated 2026-12-08.*
 
 ## Strava mileage
 Updated from Strava's gear totals after every activity. Strava totals include everything logged to that gear, including sessions from before this journal.
@@ -14,7 +14,7 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
 | [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 21.3 km | Active | 600–800 km (~3% used) |
 | [Moab](#moab) | Shoe | — | Merrell Moab | 6.4 km | Active (walking/hiking) | — |
 | [FuzionFit+](#fuzionfit-plus) | Shoe | not in Strava | Puma FuzionFit+ | — (45.4 km in this journal) | Retired from running | — |
-| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 160.0 km | Active | Fitted 12-05 (70 mm stem); first service if not done with the fit |
+| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 160.0 km | Active | Crashed 12-08: shop check before riding (hanger, derailleur, shifter) |
 | [Draco](#draco) | Bike | Draco | Cosmic Eldorado 1.0L (MTB) | 92.2 km | Active | — |
 | [Arrow](#arrow) | Bike | Arrow | Road bike | 828.8 km | Retired (sold) | — |
 
@@ -57,6 +57,10 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
     - Stem swapped from the stock 80 mm to 70 mm (shorter reach)
     - To check over the next rides: knee pain gone? palms, shoulder and lower back? any new back-of-knee or hamstring soreness from the higher saddle?
     - Record the saddle height (centre of the crank axle to the top of the saddle) and setback, so the position can be restored if the seatpost slips.
+- **Crash (2026-12-08):** hit a pothole about 1 km from home and slid. Right shifter and handlebar scratched; rear derailleur knocked out of alignment (likely a bent derailleur hanger). Rode home.
+    - Before the next ride: shop check of the derailleur hanger alignment, rear derailleur, right shifter/brake lever function, bar and stem (alignment and bolts), wheels (true, spokes) and tyres.
+    - Don't shift into the largest cog until the hanger is checked; a bent hanger can push the derailleur into the spokes.
+    - Check the helmet for cracks or dents; replace it if it hit the ground.
 
 ### Draco · Cosmic Eldorado 1.0L · `draco` {#draco}
 - **Bike:** Cosmic Eldorado 1.0L, green, 26" MTB

@@ -6,15 +6,15 @@ Sessions are analysed with Claude (using my Strava data) and written up here as 
 
 ## Current focus
 
-### Running: New To Running complete (first 5 km on 12-06). Next: Runna "Run Faster", 10 weeks, 3 runs a week
-1. **Effort cap:** easy-run HR under 160. The new shoes feel fast; run by HR, not by feel.
-2. **Cadence:** metronome at 148, then 150. Smaller steps landing under the hips, rhythm from the arms.
-3. **Pacing:** no start surges and no sprint finishes.
+### Running: Runna "Run Faster", 10 weeks, 3 runs a week (from week 50)
+1. **Easy runs easy:** HR under 160. Only the plan's speed sessions are hard.
+2. **Form:** thigh drive from the hips, land under the hips, metronome at 148.
+3. **Pacing:** start slow, finish fastest (as on 12-06).
 
 ### Cycling: Zone 2 base on Naos (Triban RC520)
-1. **Long ride:** one 90 min+ Zone 2 ride a week (done: 2 h 40 min on 11-29).
+1. **Long ride:** one 90 min+ Zone 2 ride a week, with ~1 bottle and 30–60 g carbs per hour.
 2. **Solo legs easy:** HR under ~145 to and from group rides, where traffic allows.
-3. **Bike fit:** shop fit and first service now that Naos is past 100 km.
+3. **Bike:** repair and check after the 12-08 crash before riding again.
 
 ### Triathlon: sprint, Sun 12-20 (300 m swim / 20 km bike / 3 km run)
 1. **Swim is the limiter:** 3 swims a week; 300 m with at most 2 short wall rests by 12-13.
@@ -51,7 +51,7 @@ Details: [Running focus](focus/running.md) · [Cycling focus](focus/cycling.md) 
 | 2026-11-04 | Run | [2 × 1.5 km](sessions/2026/2026-11-04-run.md) | Rep 1 too fast, rep 2 at HR 176 |
 | 2026-11-03 | Run | [Continuous 2 km](sessions/2026/2026-11-03-run.md) | 9:03/km at HR 162, too fast for conversational |
 
-Weekly reviews: [2026-W48](weekly/2026-W48.md) · [2026-W47](weekly/2026-W47.md) · [2026-W46](weekly/2026-W46.md) · [2026-W45](weekly/2026-W45.md)
+Weekly reviews: [2026-W49](weekly/2026-W49.md) · [2026-W48](weekly/2026-W48.md) · [2026-W47](weekly/2026-W47.md) · [2026-W46](weekly/2026-W46.md) · [2026-W45](weekly/2026-W45.md)
 
 ## Session entry template
 
