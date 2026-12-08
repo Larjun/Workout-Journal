@@ -60,7 +60,9 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
 - **Crash (2026-12-08):** hit a pothole about 1 km from home and slid. Right shifter and handlebar scratched; rear derailleur knocked out of alignment (likely a bent derailleur hanger). Rode home.
     - Before the next ride: shop check of the derailleur hanger alignment, rear derailleur, right shifter/brake lever function, bar and stem (alignment and bolts), wheels (true, spokes) and tyres.
     - Don't shift into the largest cog until the hanger is checked; a bent hanger can push the derailleur into the spokes.
-    - Check the helmet for cracks or dents; replace it if it hit the ground.
+    - Damage seen in photos: right shifter hood and lever blade scuffed, bar tape torn through to the bar on the right drop, rear derailleur (Shimano 105) scuffed and out of line.
+    - **Helmet cracked and dented: retired.** Replace before the next ride.
+    - Bar tape: replace (it was due to come off anyway to level the hoods).
 
 ### Draco · Cosmic Eldorado 1.0L · `draco` {#draco}
 - **Bike:** Cosmic Eldorado 1.0L, green, 26" MTB
