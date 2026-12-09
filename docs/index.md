@@ -14,7 +14,7 @@ Sessions are analysed with Claude (using my Strava data) and written up here as 
 ### Cycling: Zone 2 base on Naos (Triban RC520)
 1. **Long ride:** one 90 min+ Zone 2 ride a week, with ~1 bottle and 30–60 g carbs per hour.
 2. **Solo legs easy:** HR under ~145 to and from group rides, where traffic allows.
-3. **Bike:** repair and check after the 12-08 crash before riding again.
+3. **Bike:** repaired 12-09 after the 12-08 crash (hanger straightened, new bar tape, new helmet). First ride: check shifting and brakes.
 
 ### Triathlon: sprint, Sun 12-20 (300 m swim / 20 km bike / 3 km run)
 1. **Swim is the limiter:** 3 swims a week; 300 m with at most 2 short wall rests by 12-13.

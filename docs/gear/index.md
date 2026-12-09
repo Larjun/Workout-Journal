@@ -2,7 +2,7 @@
 
 Draco and Naos are named after stars. What I train in, how far it's gone, and when to replace it. Each session's front matter has a `gear:` field with one of the IDs below, and the totals table is rebuilt from those fields every time the site builds.
 
-*Last updated 2026-12-08.*
+*Last updated 2026-12-09.*
 
 ## Strava mileage
 Updated from Strava's gear totals after every activity. Strava totals include everything logged to that gear, including sessions from before this journal.
@@ -14,7 +14,7 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
 | [Winflo 12](#winflo-12) | Shoe | Winflo 12 | Nike Winflo 12 | 21.3 km | Active | 600–800 km (~3% used) |
 | [Moab](#moab) | Shoe | — | Merrell Moab | 6.4 km | Active (walking/hiking) | — |
 | [FuzionFit+](#fuzionfit-plus) | Shoe | not in Strava | Puma FuzionFit+ | — (45.4 km in this journal) | Retired from running | — |
-| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 160.0 km | Active | Crashed 12-08: shop check before riding (hanger, derailleur, shifter) |
+| [Naos](#naos) | Bike | Naos | Decathlon Triban RC520 (road) | 160.0 km | Active | Repaired 12-09 after the 12-08 crash; cosmetic chips on derailleur and shifter |
 | [Draco](#draco) | Bike | Draco | Cosmic Eldorado 1.0L (MTB) | 92.2 km | Active | — |
 | [Arrow](#arrow) | Bike | Arrow | Road bike | 828.8 km | Retired (sold) | — |
 
@@ -63,6 +63,7 @@ Updated from Strava's gear totals after every activity. Strava totals include ev
     - Damage seen in photos: right shifter hood and lever blade scuffed, bar tape torn through to the bar on the right drop, rear derailleur (Shimano 105) scuffed and out of line.
     - **Helmet cracked and dented: retired.** Replace before the next ride.
     - Bar tape: replace (it was due to come off anyway to level the hoods).
+    - **Repaired 2026-12-09:** shop straightened the derailleur hanger and adjusted the rear derailleur at no charge, and fitted new bar tape (paid). New helmet bought (paid). Cosmetic chips remain on the rear derailleur and right shifter; check shifting through all 11 cogs and brake feel on the first ride.
 
 ### Draco · Cosmic Eldorado 1.0L · `draco` {#draco}
 - **Bike:** Cosmic Eldorado 1.0L, green, 26" MTB
